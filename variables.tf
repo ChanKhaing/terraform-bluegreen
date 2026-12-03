@@ -72,3 +72,18 @@ variable "blue_instance_count" {
   type        = number
   default     = 2
 }
+
+
+##### green environment variables #####
+
+variable "enable_green_env" {
+  description = "Enable green environment"
+  type        = bool
+  default     = true
+}
+
+variable "green_instance_count" {
+  description = "Number of instances in green environment"
+  type        = number
+  default     = 2
+}
